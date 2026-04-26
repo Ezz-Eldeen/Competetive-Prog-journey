@@ -12,7 +12,9 @@
                 "${fileDirname}\\${fileBasenameNoExtension}.exe"
             ],
             "options": {
-                "cwd": "Z:\\MinGW\\bin"
+                // "cwd": "Z:\\MinGW\\bin"
+                "cwd": "${fileDirname}"
+
             },
             "problemMatcher": [
                 "$gcc"
@@ -25,4 +27,6 @@
         }
     ],
     "version": "2.0.0"
+    // "version": "6.3.0"
+
 }
